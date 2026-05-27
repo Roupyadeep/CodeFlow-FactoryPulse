@@ -1,9 +1,6 @@
 # requirements for Factory Pulse AI project
 
-# Front‑end (Vite / React)
-vite==5.4.0
-react==18.3.1
-react-dom==18.3.1
+# Front-end packages should be in package.json, not here.
 
 # Back‑end (FastAPI)
 fastapi==0.115.0
